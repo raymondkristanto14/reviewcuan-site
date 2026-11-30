@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/affiliate", "destination": "/", "permanent": false },
+    { "source": "/affiliate.html", "destination": "/", "permanent": false }
+  ]
 }
